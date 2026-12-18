@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#051614">
+  <title>Wizard School · Magie im Wilden Westen | RedM</title>
+  <meta name="description" content="Entdecke Wizard School, deutschsprachiges Fantasy-Rollenspiel auf RedM. Lerne die elf mystischen Klassen kennen und finde deinen Weg in den Wilden Westen.">
+  <meta property="og:title" content="Wizard School · Die Lehren der Magie im Wilden Westen">
+  <meta property="og:description" content="Elf mystische Klassen, ein Grenzland voller Geheimnisse und deine Geschichte auf RedM.">
+  <meta property="og:image" content="assets/schule.webp">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="preload" href="assets/druide-siegel.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/neothic.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="content.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a href="#inhalt" class="skip">Zum Inhalt</a>
+<video id="backfilm" aria-hidden="true" tabindex="-1" autoplay muted loop playsinline disablepictureinpicture preload="none"
+  data-wide="assets/mondzauber.mp4" data-portrait="assets/mondzauber-mobil.mp4"></video>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.3"/></symbol>
+  <symbol id="discord" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M20.2 4.7A19 19 0 0 0 15.4 3l-.6 1.4a18 18 0 0 0-5.6 0L8.6 3a19 19 0 0 0-4.8 1.7C.9 9.1.1 13.3.5 17.4A19 19 0 0 0 6.4 21l1.2-2a11 11 0 0 1-1.9-1l.5-.4a13.6 13.6 0 0 0 11.6 0l.5.4a11 11 0 0 1-1.9 1l1.2 2a19 19 0 0 0 5.9-3.6c.4-4.8-.9-9.1-3.3-12.7ZM8.1 15.5c-1.2 0-2.1-1.1-2.1-2.5s.9-2.5 2.1-2.5 2.2 1.1 2.2 2.5-.9 2.5-2.2 2.5Zm7.8 0c-1.3 0-2.2-1.1-2.2-2.5s1-2.5 2.2-2.5 2.1 1.1 2.1 2.5-.9 2.5-2.1 2.5Z"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.9a1 1 0 0 1 1.55-.84l13 8.1a1 1 0 0 1 0 1.68l-13 8.1A1 1 0 0 1 6 20z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></symbol>
+  <symbol id="diamond" viewBox="0 0 24 24"><path d="m12 0 2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M2 5q5-2 10 1.4Q17 3 22 5v14q-5-2-10 1.4Q7 17 2 19zM12 6.4v14M5 8.5q2-.4 4 .5M5 12q2-.4 4 .5M15 9q2-.9 4-.5M15 12.5q2-.9 4-.5"/></symbol>
+
+  <symbol id="stars" viewBox="0 0 24 24"><path d="M9 4c.9 6.2 2.4 8.2 8 9-5.6.7-7.1 2.7-8 9-.7-6.3-2.2-8.3-8-9 5.8-.8 7.3-2.8 8-9ZM19 1v7m-3.5-3.5h7M19 17v4m-2-2h4"/></symbol>
+  <symbol id="bars" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+  <symbol id="soundOn" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="soundOff" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+</svg>
+<header id="mast">
+  <a class="brand" href="#top"><img src="assets/icon.png" width="160" height="160" alt="" class="brand-logo">Wizard School</a>
+  <div id="navigation">
+    <nav aria-label="Hauptmenü">
+      <a href="#klassen" aria-current="location">Klassen</a>
+      <a href="#welt">Spielwelt</a>
+      <a href="#medien">Medien</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="external">
+      <div class="media-controls">
+        <button class="motion" type="button" aria-controls="backfilm" title="Hintergrundvideo abspielen" aria-label="Hintergrundvideo abspielen" hidden><svg class="icon" aria-hidden="true"><use href="#play"/></svg></button>
+        <button class="sound" type="button" aria-pressed="false" aria-label="Musik einschalten" title="Musik einschalten"><svg class="icon"><use href="#soundOff"/></svg><span id="soundLabel">Musik aus</span></button>
+      </div>
+      <a href="https://wizardschool.tebex.io/" target="_blank" rel="noopener noreferrer">Shop</a>
+      <a href="https://discord.gg/wizardschool" target="_blank" rel="noopener noreferrer">Discord</a>
+    </div>
+  </div>
+  <a class="primary join-now" href="#einstieg">Mitspielen <svg class="icon"><use href="#diamond"/></svg></a>
+  <button class="hamburger" aria-controls="navigation" aria-expanded="false" aria-label="Menü öffnen"><svg class="icon"><use href="#bars"/></svg></button>
+</header>
+<div id="curtain" hidden></div>
+<audio id="sound" src="assets/wizard-school.mp3" loop preload="none"></audio>
+<main id="inhalt" tabindex="-1">
+  <section id="top" aria-label="Klassen entdecken">
+    <div class="backdrop" aria-hidden="true"><div class="bg"></div><div class="fog"></div><div class="dust"></div><div class="orbit"></div><div class="grain"></div></div>
+    <p class="eyebrow kicker">Deutsches RedM-Roleplay</p>
+    <h1><span>Wizard</span> <span>School</span></h1>
+    <a class="seal" href="#klassen" aria-label="Druide im Klassenbuch ansehen"><img id="sigil" width="890" height="890" alt="" src="assets/druide-siegel.webp" fetchpriority="high"></a>
+    <div class="intro" aria-live="polite" aria-atomic="true">
+      <h2><a href="#klassen" id="className">Druide</a></h2>
+      <p id="motto">Du liest die Spuren der Tiere und kennst die Kraft der Pflanzen.</p>
+    </div>
+    <div class="picker">
+      <button class="prev" aria-label="Vorherige Klasse"><svg class="icon"><use href="#chevron"/></svg></button>
+      <div id="roster" role="group" aria-label="Klasse wählen"></div>
+      <button class="next" aria-label="Nächste Klasse"><svg class="icon"><use href="#chevron"/></svg></button>
+    </div>
+  </section>
+  <section id="klassen" aria-labelledby="classHeading" class="chapter">
+    <div class="split focus">
+      <div class="picture">
+        <img id="classImage" src="assets/druide-paar.webp" alt="Druiden im Schulgarten" loading="lazy" width="1450" height="816">
+        <button class="zoom" id="classZoom" aria-label="Klassenbild vergrößern"><svg class="icon"><use href="#expand"/></svg></button>
+      </div>
+      <div class="copy">
+        <div class="choose">
+          <label for="chooseClass">Klassenbuch</label>
+          <div class="select"><select id="chooseClass" aria-label="Klasse im Klassenbuch wählen"></select><svg class="icon"><use href="#chevron"/></svg></div>
+        </div>
+        <div aria-live="polite">
+          <h2 id="classHeading">Die Sprache der Natur</h2>
+          <p id="classText"></p>
+        </div>
+        <div class="controls">
+          <button id="classNext" class="line-link">Nächste Klasse</button>
+          <button class="primary" id="classFilm" hidden><svg class="icon"><use href="#play"/></svg>Fähigkeiten im Spiel</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="chapter" id="welt">
+    <header class="heading"><p class="eyebrow">Orte und Geschichten</p><h2>Spielwelt</h2></header>
+      <div class="world-stage split">
+        <div class="picture"><img id="worldImage" loading="lazy" src="assets/frontier.jpg" alt="Eine Gestalt im Mondlicht auf der Hauptstraße"><button class="zoom" id="worldZoom" aria-label="Bild vergrößern"><svg class="icon"><use href="#expand"/></svg></button></div>
+        <div class="copy">
+          <div class="world-buttons" aria-label="Spielwelt entdecken" role="group"><button aria-pressed="true">Magie</button><button aria-pressed="false">Alltag</button><button aria-pressed="false">Wildnis</button></div>
+          <div aria-live="polite"><h3 id="worldHeading">Unter dem Mond</h3><p id="worldText">Eine letzte Kutsche poltert über das Pflaster. Als die Hufe verklungen sind, hörst du ein Flüstern. Am Ende der Allee brennt noch Licht in der Schule.</p><p id="worldInfo">Auf Wizard School spielst du deine eigene Figur im Wilden Westen. Lerne die Magie der Klassen kennen, sammle Kräuter im Schulgarten und finde heraus, wer die alten Ritualplätze noch besucht.</p></div>
+          <button class="line-link" id="read"><svg class="icon"><use href="#book"/></svg>Tagebuch öffnen</button>
+        </div>
+      </div>
+      <div class="guide"><h3>Reiseführer</h3><div id="guideItems"></div></div>
+
+  </section>
+  <section class="chapter" id="medien">
+    <header class="heading"><p class="eyebrow">Aus der Spielwelt</p><h2>Medien</h2></header>
+      <div class="films">
+        <button class="movie" data-film="hexer"><img src="assets/hexer.webp" loading="lazy" alt=""><span class="play"><svg class="icon"><use href="#play"/></svg></span><span class="movie-info"><span class="eyebrow">Skill-Video · 0:32</span>Der Hexer</span></button>
+        <button class="movie" data-film="nekromant"><img src="assets/nekromant.webp" loading="lazy" alt=""><span class="play"><svg class="icon"><use href="#play"/></svg></span><span class="movie-info"><span class="eyebrow">Skill-Video · 0:35</span>Der Nekromant</span></button>
+      </div>
+      <div id="gallery" aria-label="Bildergalerie"></div>
+      <button id="more" class="line-link" aria-expanded="false" aria-controls="gallery">Alle Bilder zeigen</button>
+
+  </section>
+  <section class="chapter faq" id="faq">
+    <header class="heading"><p class="eyebrow">Hilfe und Spieltipps</p><h2>Häufige Fragen</h2></header>
+      <div class="answers">
+        <details><summary>Was ist Wizard School?</summary><p>Wizard School ist ein deutschsprachiger Rollenspielserver auf RedM. Du triffst andere Spieler in einer Westernwelt, in der ein Kräuterhändler zugleich ein Druide sein kann.</p></details>
+        <details><summary>Wo finde ich die Regeln und die Einreise?</summary><p>Im <a href="https://discord.gg/wizardschool" target="_blank" rel="noopener noreferrer">Wizard-School-Discord</a> findest du die aktuellen Vorgaben und Informationen zum Spielstart. Dort kannst du auch Fragen zu deiner Figur stellen.</p></details>
+        <details><summary>Welche Klassen gibt es?</summary><p>Im <a href="#klassen">Klassenbuch</a> kannst du Magier, Vampir, Werwolf, Nekromant, Druide, Heiler, Schamane, Ninja, Kitsune, Hexer und Werbär kennenlernen.</p></details>
+        <details><summary>Was kann ich neben der Magie machen?</summary><p>Du kannst zum Beispiel ein Geschäft betreiben, Pferde trainieren, Fracht mit der Eisenbahn befördern oder ein Camp in der Wildnis aufbauen. Über Telegramme hältst du Kontakt zu anderen Figuren.</p></details>
+        <details><summary>Welche Tasten brauche ich am Anfang?</summary><p>Mit <kbd>I</kbd> öffnest du das Inventar, mit <kbd>M</kbd> die Karte und mit <kbd>X</kbd> das Radialmenü. <kbd>H</kbd> ist fürs Pferd, <kbd>J</kbd> für die Kutsche und <kbd>N</kbd> für die Sprachreichweite vorgesehen.</p></details>
+        <details><summary>Wo finde ich den Shop?</summary><p>Im <a href="https://wizardschool.tebex.io/" target="_blank" rel="noopener noreferrer">offiziellen Shop</a> stehen die aktuellen Coin-Pakete und Preise. Im Spiel öffnest du das Shopmenü mit <kbd>/vip</kbd>.</p></details>
+      </div>
+
+  </section>
+  <section class="chapter join" id="einstieg">
+    <div class="join-layout split">
+      <div class="join-copy"><p class="eyebrow">Dein Einstieg</p><h2>Willkommen in Wizard School</h2>
+        <p>Ob du am Bahnhof Fahrkarten verkaufst oder nach Einbruch der Dunkelheit Geister rufst, entscheidest du. Für den Anfang brauchst du Red Dead Redemption 2 auf dem PC und RedM.</p>
+        <a class="primary" target="_blank" rel="noopener noreferrer" href="https://discord.gg/wizardschool"><svg class="icon"><use href="#discord"/></svg>Discord beitreten</a>
+      </div>
+        <ol class="steps">
+          <li><h3>Im Discord ankommen</h3><p>Lies die aktuellen Regeln und die Hinweise zur Einreise. Dort findest du auch Hilfe zur Einrichtung des Sprachchats.</p></li>
+          <li><h3>RedM vorbereiten</h3><p>Starte Red Dead Redemption 2 einmal auf deinem PC. Installiere anschließend RedM und folge den Verbindungshinweisen im Discord.</p></li>
+          <li><h3>Deine Figur entwerfen</h3><p>Was hat dich hierher verschlagen? Überlege dir einen Namen, eine Vergangenheit und einen Grund, in der Stadt zu bleiben.</p></li>
+        </ol>
+    </div>
+  </section>
+</main>
+<footer><a href="#top" class="brand"><img src="assets/icon.png" width="160" height="160" alt="" class="brand-logo">Wizard School</a><a href="#top">Zurück nach oben</a><div><a target="_blank" rel="noopener noreferrer" href="https://discord.gg/wizardschool">Discord</a><a target="_blank" rel="noopener noreferrer" href="https://wizardschool.tebex.io/">Shop</a></div></footer>
+<dialog id="viewer" aria-labelledby="modalHeading">
+  <div class="viewer-body">
+    <button class="dismiss" aria-label="Schließen"><svg class="icon"><use href="#close"/></svg></button>
+    <div class="pane"></div>
+    <div class="modal-foot">
+      <button class="prev" aria-label="Zurück"><svg class="icon"><use href="#chevron"/></svg></button>
+      <h2 id="modalHeading"></h2>
+      <button class="next" aria-label="Weiter"><svg class="icon"><use href="#chevron"/></svg></button>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
